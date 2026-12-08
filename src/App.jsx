@@ -1,4 +1,5 @@
 import BentoGrid from './components/BentoGrid';
+import CodeShowcase from './components/CodeShowcase';
 import Header from './components/Header';
 import Hero from './components/Hero';
 
@@ -9,6 +10,7 @@ const App = () => {
       <main>
         <Hero />
         <BentoGrid />
+        <CodeShowcase />
       </main>
     </div>
   );
