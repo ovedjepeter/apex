@@ -2,6 +2,7 @@ import BentoGrid from './components/BentoGrid';
 import CodeShowcase from './components/CodeShowcase';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import SystemMetrics from './components/SystemMetrics';
 
 const App = () => {
   return (
@@ -11,6 +12,7 @@ const App = () => {
         <Hero />
         <BentoGrid />
         <CodeShowcase />
+        <SystemMetrics />
       </main>
     </div>
   );
