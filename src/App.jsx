@@ -3,6 +3,8 @@ import CodeShowcase from './components/CodeShowcase';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import SystemMetrics from './components/SystemMetrics';
+import TechSpecGrid from './components/TechSpecGrid';
+import PricingGrid from './PricingGrid';
 
 const App = () => {
   return (
@@ -13,6 +15,8 @@ const App = () => {
         <BentoGrid />
         <CodeShowcase />
         <SystemMetrics />
+        <TechSpecGrid />
+        <PricingGrid />
       </main>
     </div>
   );
